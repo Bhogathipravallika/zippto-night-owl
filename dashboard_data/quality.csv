@@ -1,0 +1,9 @@
+issue,rows,fix
+Raw rows,340249,Starting point
+UTC timestamps (legacy_pos),102224,Added 5h30m to get IST
+Non-standard city spellings,102359,Mapped to 4 cities
+Duplicate rows (order_id + status),3702,Kept one
+Test order rows (after de-duplication),900,Removed
+"Refund rows, negative GMV (after cleaning)",10005,Linked to the original order
+Cancelled rows (after cleaning),8661,Excluded
+Clean delivered orders,316981,Used for analysis
